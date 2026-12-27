@@ -1,0 +1,1 @@
+C:\Users\User\Desktop\Vide\_sr_A.py

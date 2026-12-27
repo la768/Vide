@@ -1,0 +1,1 @@
+C:\Users\User\Desktop\Vide\_run_cg_st.cmd

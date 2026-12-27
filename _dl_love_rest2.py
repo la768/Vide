@@ -1,0 +1,1 @@
+C:\Users\User\Desktop\Vide\_dl_love_rest2.py
